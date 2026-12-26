@@ -1,57 +1,51 @@
 # Intersect MCC
 
-Public-facing resources from Intersect's Membership & Community Committee (MCC) — the committee responsible for membership growth, member engagement, and community-driven participation across the Cardano ecosystem.
-
-## 2026 MCC Budget
-
-The MCC's 2026 budget proposal covers seven work packages totalling $300,000 USD:
-
-| # | Work Package | Budget |
-|---|-------------|--------|
-| 1 | Membership Strategy & Growth | $25,000 |
-| 2 | Member Experience & Engagement | $30,000 |
-| 3 | Member Education & Governance Enablement | $26,000 |
-| 4 | Global Community Hubs, Regional Enablement & Localization | $75,000 |
-| 5 | Community Initiative Enablement | $60,000 |
-| 6 | Membership Benefits & Partnerships | $50,000 |
-| 7 | The Grid Events & Ecosystem Participation | $60,000 |
-
-[View the full 2026 MCC Budget Proposal](https://htmlpreview.github.io/?https://raw.githubusercontent.com/Awen-online/intersect_mcc/refs/heads/master/mcc_budget_2026.html)
-
-## Key Links
-
-- [MCC on Intersect Docs](https://docs.intersectmbo.org/intersect-overview/intersect-committees/membership-and-community-committee-mcc)
-- [MCC Contracts & Delivery Assurance](https://docs.intersectmbo.org/intersect-knowledge-base/archive/cardano-budget-archive/intersect-operational-services/2025-delivery-assurance-contract-updates/membership-and-community-committee-contracts)
-- [MCC Budget Document (Google Doc)](https://docs.google.com/document/d/1h0w3swMntVyn6TL46vB2Arj5Irkmn_7b2w6bIsQzJeU/edit)
-- [Intersect Committee Miro Boards](https://miro.com/app/board/uXjVKc5x4ak=/)
+Public resources from Intersect's Membership and Community Committee (MCC), which works on membership growth, member engagement and community participation across the Cardano ecosystem.
 
 ## Reports
 
-- [2026 MCC Budget Proposal](https://htmlpreview.github.io/?https://raw.githubusercontent.com/Awen-online/intersect_mcc/refs/heads/master/mcc_budget_2026.html) — Budget breakdown, hub model, tiers, KPIs, milestones, and community FAQ
-- [2025 Community Hubs Post-Mortem](https://htmlpreview.github.io/?https://raw.githubusercontent.com/Awen-online/intersect_mcc/refs/heads/master/hub_report.html) — Full analysis of all 6 regional hubs (May 2024 – June 2025), including FAQ addressing community questions
+| Report | What it covers |
+|---|---|
+| [2025 Community Hubs Post-Mortem](https://awen-online.github.io/intersect_mcc/hub_report.html) | The six regional hubs, May 2024 to June 2025: funding, milestones, events, sources and FAQ |
 
----
+**Hub report:** version 1.6 was voted on and released by the MCC on April 20, 2026 ([official release](https://x.com/Intersect_MCC/status/2046096644702425102)). Updated by the author to version 1.8 on December 26, 2026 ([what changed](https://github.com/Awen-online/intersect_mcc/compare/f539107...master), [original 1.6](https://github.com/Awen-online/intersect_mcc/blob/f5391073f390953073e2c7e982bfe7cac3f76fc9/hub_report.html)).
 
-<details>
-<summary>2025 Community Hubs Reference Data</summary>
+**Author:** Ian McCullough, Awen (contracted manager of the North American hub and MCC member).
 
-### The 6 Regional Hubs (May 2024 – June 2025)
+## 2025 community hubs
 
-| Hub | Region | Milestones |
-|-----|--------|------------|
-| North America (AWEN) | North America | 9 |
-| LATAM | Latin America | 9 |
-| Japan | Asia | 10 |
-| Sri Lanka (CoinCeylon) | South Asia | 10 |
-| WADA | Africa | 8 |
-| Europe (Clay Nation) | Europe | 3 |
+| Hub | Region | Original milestones | Interim milestones |
+|---|---|---|---|
+| North America (Awen) | North America | 6 of 6 | 3 of 3 |
+| LATAM | Latin America | 7 of 7 | 2 of 3 |
+| Japan | Asia | 7 of 7 | 3 of 3 |
+| Sri Lanka (CoinCeylon) | South Asia | 7 of 7 | 3 of 3 |
+| WADA | Africa | 5 of 5 | 3 of 3 |
+| Europe (Clay Nation) | Europe | 3 of 3 | none recorded |
+| **Total** | | **35 of 35** | **14 of 18** |
 
-**Key Statistics:** 173 events · 293,000+ attendees · 70% of individual memberships within hub regions · 49 milestones completed · 48 MAF documents (DocuSign-verified)
+Four interim months, three in Europe and one in LATAM, have no completion recorded in Intersect's contract archive.
 
-**Data Sources:** Milestone Acceptance Forms, Intersect Development Updates #13–#70, public records (X posts, Luma events, YouTube recordings), [Community Hubs Stats (March 2025)](https://docs.google.com/presentation/d/1LckpJMmmd4ctA9NUfA-yYwlVFI7HWiuihy1d94C9n5s/edit)
+- **Contracts:** $176,000 plus 280,001 ADA in contract value.
+- **Events:** 167 as of March 12, 2025.
+- **Attendees:** about 27,279. Intersect's raw total is 293,254, but 91% of that is footfall at large conferences and expos in Sri Lanka and Europe.
+- **Members:** 70% of Intersect's individual members were in hub regions in March 2025. The hubs did not necessarily recruit them.
+- **Signed forms:** 48 Milestone Acceptance Forms. The forms themselves are not published here.
 
-</details>
+The figures behind the report are in [hub_data.json](hub_data.json).
 
----
+## Archive
 
-*Version 1.4 · March 2026*
+- [2026 MCC Budget Proposal](https://awen-online.github.io/intersect_mcc/archive/mcc_budget_2026.html): a working draft from March 2026 that was never implemented.
+
+## Sources
+
+- [2024 CDH contracts](https://docs.intersectmbo.org/intersect-knowledge-base/archive/cardano-budget-archive/intersect-operational-services/2024-intersect-cdh-and-grant-contracts/2024-cdh-contracts) and [2024 Intersect contracts](https://docs.intersectmbo.org/intersect-knowledge-base/archive/cardano-budget-archive/intersect-operational-services/2024-intersect-cdh-and-grant-contracts/2024-intersect-contracts)
+- [2025 MCC contracts and delivery assurance](https://docs.intersectmbo.org/intersect-knowledge-base/archive/cardano-budget-archive/intersect-operational-services/2025-delivery-assurance-contract-updates/membership-and-community-committee-contracts)
+- [Community hubs stats, March 2025](https://web.archive.org/web/20260420080701/https://docs.google.com/presentation/d/1LckpJMmmd4ctA9NUfA-yYwlVFI7HWiuihy1d94C9n5s/edit) (archived copy)
+- [Intersect Development Updates #13 to #70](https://intersectmbo.org/news)
+- [MCC on Intersect Docs](https://docs.intersectmbo.org/intersect-overview/intersect-committees/membership-and-community-committee-mcc)
+- [MCC budget document](https://docs.google.com/document/d/1h0w3swMntVyn6TL46vB2Arj5Irkmn_7b2w6bIsQzJeU/edit)
+- [Intersect committee Miro boards](https://miro.com/app/board/uXjVKc5x4ak=/)
+
+*Version 1.8, December 26, 2026*

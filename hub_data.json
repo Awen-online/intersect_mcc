@@ -2,8 +2,8 @@
   "report_metadata": {
     "report_type": "Post-Mortem Report",
     "report_period": "May 2024 - June 2025",
-    "generated_date": "2026-04-07",
-    "author": "IntersectMCC (Membership & Community Committee)",
+    "generated_date": "2026-12-25",
+    "author": "Compiled by Ian McCullough (Awen), who managed the North American hub under a paid contract",
     "logo_url": "https://pbs.twimg.com/profile_banners/1829602530168295424/1754508462/1500x500",
     "total_hubs": 6,
     "total_milestones_completed": 49,
@@ -11,7 +11,7 @@
     "total_x_links_extracted": 73,
     "development_updates_referenced": 37,
     "gov_tools_links": 17,
-    "luma_event_links": 30,
+    "luma_event_links": 19,
     "data_sources": [
       {
         "name": "Milestone Acceptance Forms (MAF)",
@@ -73,7 +73,7 @@
           },
           {
             "update": "#25 (August 2, 2024)",
-            "content": "Brazil sub-hub launched at Blockchain.rio (Manager: Ot\u00c3\u00a1vio Lima); Argentina sub-hub launched at ADN (70 new members); Central Africa (Goma) launched with 80+ participants",
+            "content": "Brazil sub-hub launched at Blockchain.rio (Manager: OtÃ¡vio Lima); Argentina sub-hub launched at ADN (70 new members); Central Africa (Goma) launched with 80+ participants",
             "url": "https://www.intersectmbo.org/news/intersect-development-update-25-august-2nd"
           },
           {
@@ -202,8 +202,8 @@
         "Report updates to the global community"
       ],
       "documentation": {
-        "community_hubs_overview": "https://docs.intersectmbo.org/intersect-overview/intersect-committees/membership-and-community-committee-mcc/community-hubs",
-        "working_group_kpis": "https://committees.docs.intersectmbo.org/groups-overview/working-groups/mcc-community-hubs-working-group",
+        "community_hubs_overview": "https://docs.intersectmbo.org/intersect-overview/intersect-committees/membership-and-community-committee-mcc/community-hubs (page removed by Intersect)",
+        "working_group_kpis": "https://web.archive.org/web/20251209141917/https://committees.docs.intersectmbo.org/groups-overview/working-groups/mcc-community-hubs-working-group",
         "mcc_overview": "https://docs.intersectmbo.org/intersect-overview/intersect-committees/membership-and-community-committee-mcc",
         "contract_data": "https://docs.intersectmbo.org/intersect-knowledge-base/archive/cardano-budget-archive/intersect-operational-services/2025-delivery-assurance-contract-updates/membership-and-community-committee-contracts",
         "membership_portal": "https://members.intersectmbo.org"
@@ -262,8 +262,9 @@
       ],
       "hub_applications_opened": "May 2024 (Update #13)"
     },
-    "version": "1.6",
-    "video_recordings": 15
+    "version": "1.8",
+    "video_recordings": 15,
+    "interim_milestones_no_completion_recorded": 4
   },
   "summary": {
     "description": "Summary of all six regional community hubs with original contracts and interim extensions",
@@ -272,14 +273,14 @@
         "description": "Initial hub contracts funded by CDH (Cardano Development Holdings)",
         "funding_source": "CDH",
         "typical_duration": "5-7 months",
-        "note": "Original contract funding amounts not publicly disclosed in MAF documents"
+        "note": "Amounts are not in the MAF documents. They are published in Intersect's contract archive; see funding."
       },
       "interim_contract": {
         "start_date": "2025-04-01",
         "end_date": "2025-06-30",
         "duration_months": 3,
         "description": "Bridge funding to continue regional activities until Treasury withdrawal",
-        "funding_source": "CDH (pre-June 2025), Treasury thereafter"
+        "funding_source": "Bridge funding until Treasury withdrawal"
       }
     },
     "hubs_overview": [
@@ -452,7 +453,7 @@
                 "Hannah Williams"
               ],
               "deliverables": [
-                "AZTECA Blockchain Summit Mexico (May 15-17): 200+ participants",
+                "AZTECA Blockchain Summit Mexico (May 27 and 29): 200+ participants",
                 "Monthly Town Hall coordination",
                 "Sub-hub manager meetings",
                 "Enterprise outreach activities"
@@ -460,12 +461,18 @@
               "events": [
                 {
                   "name": "AZTECA Blockchain Summit",
-                  "date": "2025-05-15/17",
+                  "date": "2025-05-27/29",
                   "location": "Mexico",
                   "attendees": 200,
                   "note": "Major LATAM blockchain conference"
                 }
               ]
+            },
+            {
+              "number": 3,
+              "name": "June 2025",
+              "status": "no_completion_recorded",
+              "source": "Intersect contract archive"
             }
           ]
         },
@@ -774,7 +781,7 @@
               "workshop_links": [
                 "https://lu.ma/pm6dcotc",
                 "https://lu.ma/t3jvuaed",
-                "https://lu.ma/zlrgjwxl"
+                "https://web.archive.org/web/20250424021219/https://lu.ma/zlrgjwxl"
               ],
               "town_hall_links": [
                 "https://x.com/IntersectJapan/status/1908127036671205456",
@@ -1525,7 +1532,7 @@
           "note": "First inter-regional hub town hall bringing together all 6 hubs"
         },
         "university_students_reached": 700,
-      "university_students_breakdown": "400+ engineering students reached via the university workshop series + 225 students at UniHack 2025 (61 teams across 18 universities) + 108 certified at University of Kelaniya. Some overlap is possible across these groups; figure is a conservative roll-up.",
+        "university_students_breakdown": "400+ engineering students reached via the university workshop series + 225 students at UniHack 2025 (61 teams across 18 universities) + 108 certified at University of Kelaniya. Some overlap is possible across these groups; figure is a conservative roll-up.",
         "media_coverage": [
           "Siyatha News TV features",
           "DailyFT press",
@@ -1920,7 +1927,7 @@
       ],
       "kpis": {
         "total_attendees_sub_hub_launches": 584,
-        "total_attendees_sub_hub_launches_note": "Sum of Ghana (179) + Kenya (157) + DRC (248) sub-hub launch events only. Total attendees across all WADA events (including X Spaces, town halls, AMM, and other engagements) = 1,391 per March 2025 Existing Community Hubs Report.",
+        "total_attendees_sub_hub_launches_note": "Sum of DRC (179) + Ghana (157) + Kenya (248) sub-hub launch events only. Total attendees across all WADA events (including X Spaces, town halls, AMM, and other engagements) = 1,391 per March 2025 Existing Community Hubs Report.",
         "total_attendees_all_events": 1391,
         "localized_hubs": [
           "Ghana",
@@ -1973,7 +1980,29 @@
           "contract_amount_ada": 15385,
           "sows": 0,
           "maf_required": false,
-          "note": "Europe Hub did not require Milestone Acceptance Forms for interim contract"
+          "note": "Europe Hub did not require Milestone Acceptance Forms for interim contract",
+          "commencement_payment_ada": 6154,
+          "commencement_status": "completed",
+          "milestones": [
+            {
+              "number": 1,
+              "name": "April 2025",
+              "status": "no_completion_recorded",
+              "source": "Intersect contract archive"
+            },
+            {
+              "number": 2,
+              "name": "May 2025",
+              "status": "no_completion_recorded",
+              "source": "Intersect contract archive"
+            },
+            {
+              "number": 3,
+              "name": "June 2025",
+              "status": "no_completion_recorded",
+              "source": "Intersect contract archive"
+            }
+          ]
         },
         "amm": {
           "amount": 14286,
@@ -2266,7 +2295,7 @@
         "email": "awen@intersectmbo.org",
         "luma": {
           "name": "Intersect NA Events",
-          "url": "https://lu.ma/intersectNA"
+          "url": "https://web.archive.org/web/20241129213641/https://lu.ma/intersectNA"
         }
       },
       "milestones": {
@@ -2390,7 +2419,7 @@
         },
         {
           "name": "Dr. Adam Rusch",
-          "role": "DRep Debate Moderator / Founder of Awen (servicer)",
+          "role": "DRep Debate Moderator",
           "event": "GM2025 DRep Debate",
           "date": "2025-01-25"
         },
@@ -2980,7 +3009,9 @@
           "GM2025 featured Logan Panchot (ClarityDAO) and Ken Ladd as DRep",
           "Hosted Cardano X Consensus 2025 side event in Toronto (May 16, 2025)",
           "Collaborated with Stand with Crypto, Project Catalyst, ETH Chicago"
-        ]
+        ],
+        "events_as_of_march_12_2025": 12,
+        "total_hub_events_note": "18 is the hub's own end-of-program count. The report uses Intersect's 12 so all hubs are counted on the same date."
       },
       "payment_status": "All milestones approved"
     }
@@ -3163,12 +3194,18 @@
         "amount": 12000,
         "currency": "ADA"
       },
-      "europe": null,
-      "total_ada": 88018
+      "europe": {
+        "amount": 15385,
+        "currency": "ADA",
+        "commencement_payment_ada": 6154,
+        "note": "No monthly completions recorded"
+      },
+      "total_ada": 103403
     },
     "program_totals": {
       "total_usd": 176000,
-      "total_ada": 264616
+      "total_ada": 280001,
+      "note": "Contract values, not confirmed payments"
     }
   },
   "roi_analysis": {
@@ -3176,24 +3213,27 @@
     "usd_hubs_only": {
       "total_spend": 161000,
       "individual_members": 1249,
-      "events": 164,
-      "events_note": "NA event count was updated from 12 (March 2025 snapshot) to 18 (NA hub's own end-of-program KPI rollup). Other USD hubs use the March 2025 snapshot figure and may also undercount Phase 2 activity.",
-      "milestones": 46,
-      "adjusted_attendees": 27279
+      "events": 158,
+      "events_note": "March 12, 2025 snapshot for every hub.",
+      "milestones": 32,
+      "adjusted_attendees": 27279,
+      "milestones_note": "Phase 1 milestones only, to match Phase 1 dollars."
     },
     "program_wide_metrics": {
       "cost_per_individual_member": 128.9,
-      "cost_per_event": 982,
+      "cost_per_event": 1019,
       "cost_per_attendee": 4.58,
       "cost_per_attendee_note": "$125,000 (USD hubs minus Sri Lanka's $36K) divided by 27,279 adjusted attendees. Sri Lanka is excluded from both numerator and denominator because its 165,122-attendee figure reflects total reach of large conferences/radio coverage, not hub-organized attendance.",
-      "cost_per_milestone": 3500,
+      "cost_per_milestone": 5031,
       "avg_monthly_cost_per_hub": 2640,
       "avg_monthly_cost_per_hub_note": "$161,000 / 61.6 hub-months. Per-hub durations: Japan 14, LATAM 13, SL 13, WADA 12, NA 9.4. Range: $2,000/mo (Japan) to $3,231/mo (LATAM). NA = $2,660/mo.",
       "avg_contract_per_hub": 32200,
       "avg_contract_per_hub_note": "$161,000 Phase 1 USD / 5 USD-contracted hubs (Europe excluded — ADA contract)",
       "pct_intersect_members_in_hub_regions": 70,
       "pct_intersect_members_in_hub_regions_note": "1,268 hub individual members / ~1,799 total Intersect individual members per March 2025 Existing Community Hubs Report. The August 2024 '35% of members attributed to hubs' figure (Update #28) is a different metric (direct recruitment) and is not directly comparable.",
-      "milestone_completion_rate": 100
+      "cost_per_individual_member_note": "Contract dollars per individual member located in the hub region. Not a recruitment cost.",
+      "milestones_completed": 49,
+      "interim_milestones_no_completion_recorded": 4
     },
     "per_hub_efficiency": {
       "japan": {
@@ -3203,20 +3243,22 @@
         "events": 61,
         "cost_per_member": 52.53,
         "cost_per_event": 459,
-        "ada_returned": 15436
+        "ada_returned": 15436,
+        "phase_1_milestones": 7,
+        "cost_per_milestone": 4000
       },
       "north_america": {
         "phase_1_usd": 25000,
         "members": 239,
-        "events": 18,
-        "events_source": "NA hub's own end-of-program KPI rollup (kpis.total_hub_events). Was 12 in the March 12, 2025 snapshot.",
+        "events": 12,
+        "events_source": "March 12, 2025 snapshot",
         "cost_per_member": 104.6,
-        "cost_per_event": 1389,
-        "cost_per_milestone": 2778,
-        "milestones": 9,
+        "cost_per_event": 2083,
+        "cost_per_milestone": 4167,
         "duration_months": 9.4,
         "cost_per_month": 2660,
-        "enterprise_members": 6
+        "enterprise_members": 6,
+        "phase_1_milestones": 6
       },
       "sri_lanka": {
         "phase_1_usd": 36000,
@@ -3224,21 +3266,27 @@
         "events": 21,
         "cost_per_member": 136.88,
         "cost_per_event": 1714,
-        "students_trained": 700
+        "students_trained": 700,
+        "phase_1_milestones": 7,
+        "cost_per_milestone": 5143
       },
       "latam": {
         "phase_1_usd": 42000,
         "members": 127,
         "events": 18,
         "cost_per_member": 330.71,
-        "cost_per_event": 2333
+        "cost_per_event": 2333,
+        "phase_1_milestones": 7,
+        "cost_per_milestone": 6000
       },
       "africa_wada": {
         "phase_1_usd": 30000,
         "members": 87,
         "events": 46,
         "cost_per_member": 344.83,
-        "cost_per_event": 652
+        "cost_per_event": 652,
+        "phase_1_milestones": 5,
+        "cost_per_milestone": 6000
       }
     }
   },
@@ -3262,6 +3310,7 @@
     "original_contract_mafs": 35,
     "interim_contract_mafs": 13,
     "total_milestones": 49,
-    "milestone_completion_rate": "100%"
+    "interim_milestones_no_completion_recorded": 4,
+    "note": "48 forms for 49 completed milestones. None is listed for WADA's May 2025 milestone."
   }
 }
